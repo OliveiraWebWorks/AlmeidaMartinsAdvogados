@@ -1,0 +1,111 @@
+#equipe{
+    background-image: url(images/layout/fundo\ azul.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 550px;
+}
+
+
+#titulo-equipe{
+    font-size: 25px;
+    color: white;
+}
+
+#linha-lateral{
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center; 
+    justify-content: left;
+    justify-items: left;
+}
+
+#depois{
+    width: 1000px;
+    background-color: white;
+    height: 1px;
+}
+
+#container2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.advogados{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    justify-items: center;
+    font-size: 18px;
+}
+
+#advogado1{
+    background-image: url(images/advogados/advogado\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#advogado2{
+    background-image: url(images/advogados/advogado\ 2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#advogada1{
+    background-image: url(images/advogados/advogada.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#advogada2{
+    background-image: url(images/advogados/advogada2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#btn-equipe{
+    background-color: #F4F3F6;
+    width: 200px;
+    padding: 10px;
+    margin-top: 30px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+#btn-equipe > a{
+    text-decoration: none;
+    color: #104896;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#btn-equipe > a:hover{
+    color: white;
+}
+
+#btn-equipe:hover{
+    background-color: #1e31484f;
+    border-color: white;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+}
+

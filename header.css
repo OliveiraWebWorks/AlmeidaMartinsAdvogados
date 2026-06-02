@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    justify-items: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background-color: #0C213B;
+    color: white;
+    padding: 20px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav > a{
+    color: white;
+    text-decoration: none;
+}
+
+nav > a:hover{
+    text-decoration: underline;
+}
+
+/*backgorund image*/
+
+#background-sala{
+    background-image: url(images/salas/sala\ azul\ 2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 570px;
+    margin-top: 70px;
+}
+
+#pai{
+    padding: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#titulo{
+    color: white;
+}
+
+#saiba{
+    background-color: #1E3148;
+    width: 150px;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.719);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#saiba > a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+#saiba > a:hover{
+    color: #104896;
+}
+
+#saiba:hover{
+    background-color: white;
+    border-color: #1E3148;
+}

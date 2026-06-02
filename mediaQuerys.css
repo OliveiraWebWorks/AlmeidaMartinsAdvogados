@@ -1,0 +1,451 @@
+@charset "UTF-8";
+
+/* =========================================================
+   MEDIA QUERYS - Martins & Almeida Advogados
+   Arquivo separado para carregar DEPOIS dos CSS principais.
+
+   Ativar no HTML:
+   <link rel="stylesheet" href="mediaQuerys.css">
+========================================================= */
+
+
+/* =========================
+   NOTEBOOK / TABLET
+========================= */
+@media screen and (max-width: 1200px){
+
+    header{
+        justify-content: space-between;
+        padding: 18px 35px;
+        box-sizing: border-box;
+    }
+
+    nav{
+        gap: 16px;
+    }
+
+    #background-sala{
+        height: 520px;
+    }
+
+    #pai{
+        padding: 170px 90px;
+    }
+
+    #empresa{
+        padding: 90px 60px;
+    }
+
+    #container{
+        gap: 50px;
+        align-items: center;
+    }
+
+    #img img{
+        max-width: 420px;
+        width: 100%;
+    }
+
+    #text{
+        padding-top: 30px;
+    }
+
+    #text br{
+        display: none;
+    }
+
+    #before,
+    #after{
+        width: 260px;
+    }
+
+    #container-pai{
+        flex-wrap: wrap;
+        max-width: 900px;
+    }
+
+    #area{
+        height: auto;
+        padding: 70px 30px;
+    }
+
+    #equipe{
+        height: auto;
+        padding-bottom: 70px;
+    }
+
+    #depois{
+        width: 650px;
+    }
+
+    #container2{
+        flex-wrap: wrap;
+        max-width: 900px;
+    }
+}
+
+
+/* =========================
+   TABLET / CELULAR GRANDE
+========================= */
+@media screen and (max-width: 900px){
+
+    header{
+        padding: 16px 24px;
+    }
+
+    #nome{
+        font-size: 18px !important;
+    }
+
+    #advogados{
+        margin-left: 22px !important;
+    }
+
+    #background-sala{
+        margin-top: 68px;
+        height: 480px;
+        background-position: center;
+    }
+
+    #pai{
+        padding: 160px 45px;
+    }
+
+    #titulo h1{
+        font-size: 34px;
+        line-height: 1.15;
+    }
+
+    #empresa{
+        padding: 75px 35px;
+    }
+
+    #container{
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    #sub-titulo{
+        text-align: center;
+    }
+
+    #text{
+        padding-top: 15px;
+        max-width: 720px;
+    }
+
+    .texto{
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    #slogan{
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    #container1{
+        gap: 18px;
+    }
+
+    #before,
+    #after{
+        width: 140px;
+    }
+
+    #titulo-area h3{
+        text-align: center;
+    }
+
+    #container-pai{
+        display: grid;
+        grid-template-columns: repeat(2, minmax(180px, 1fr));
+        gap: 24px;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .area-atuacao{
+        width: 100%;
+        height: 230px;
+        text-align: center;
+    }
+
+   
+    #linha-lateral{
+        justify-content: center;
+        padding: 50px 25px;
+    }
+
+    #depois{
+        display: none;
+    }
+
+    #container2{
+        display: grid;
+        grid-template-columns: repeat(2, minmax(210px, 1fr));
+        gap: 24px;
+        width: 100%;
+        max-width: 540px;
+    }
+
+    .advogados{
+        width: 100%;
+        height: 270px;
+    }
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+@media screen and (max-width: 768px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    header{
+        min-height: 72px;
+        padding: 14px 18px;
+    }
+
+    #name{
+        z-index: 1002;
+    }
+
+    #nome{
+        font-size: 16px !important;
+        line-height: 1.1;
+    }
+
+    #advogados{
+        margin-left: 18px !important;
+    }
+
+    #background-sala{
+        
+         background-image: url(images/salas/sala\ azul\ 2.png);
+         background-size: cover;
+         background-position: center;
+         background-repeat: no-repeat;
+        margin-top: 72px;
+        height: auto;
+        min-height: 460px;
+    }
+
+    #pai{
+        padding: 140px 22px 90px;
+        align-items: center;
+        text-align: center;
+    }
+
+    #titulo h1{
+        font-size: 31px;
+        line-height: 1.15;
+    }
+
+    #saiba{
+        width: 145px;
+    }
+
+    #empresa{
+        padding: 65px 22px;
+    }
+
+    #sub-titulo h2{
+        font-size: 28px;
+    }
+
+    #container{
+        gap: 18px;
+    }
+
+    img{
+        padding-top: 22px;
+    }
+
+    #img img{
+        max-width: 330px;
+    }
+
+    #text{
+        padding-top: 10px;
+    }
+
+    .texto{
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    #slogan{
+        font-size: 17px;
+    }
+
+    #area{
+        padding: 60px 20px;
+    }
+
+    #container1{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #before,
+    #after{
+        width: 120px;
+    }
+
+    #container-pai{
+        grid-template-columns: 1fr;
+        max-width: 280px;
+        gap: 18px;
+    }
+
+    .area-atuacao{
+        height: 230px;
+        text-align: center;
+    }
+
+    .predio{
+        padding-left: 0;
+    }
+
+    #btn-areas{
+        width: 210px;
+    }
+
+    #equipe{
+        padding-bottom: 60px;
+    }
+
+    #linha-lateral{
+        padding: 45px 20px 30px;
+    }
+
+    #titulo-equipe{
+        font-size: 23px;
+        text-align: center;
+    }
+
+    #container2{
+        grid-template-columns: 1fr;
+        max-width: 280px;
+        gap: 22px;
+    }
+
+    .advogados{
+        height: 300px;
+    }
+
+    #btn-equipe{
+        width: 215px;
+    }
+
+    /* =========================
+       FOOTER - RESERVADO
+       Quando você adicionar o footer, coloque aqui os IDs/classes.
+       Exemplo:
+       footer { ... }
+       #container-footer { ... }
+       .footer-links { ... }
+    ========================= */
+}
+
+
+/* =========================
+   CELULAR PEQUENO
+========================= */
+@media screen and (max-width: 480px){
+
+    header{
+        padding: 13px 14px;
+    }
+
+    #nome{
+        font-size: 15px !important;
+    }
+
+    #background-sala{
+        min-height: 420px;
+         background-image: url(images/salas/sala\ azul\ 2.png);
+         background-size: cover;
+         background-position: center;
+         background-repeat: no-repeat;
+    }
+
+    #pai{
+        padding: 125px 18px 80px;
+    }
+
+    #titulo h1{
+        font-size: 27px;
+    }
+
+    #saiba{
+        width: 135px;
+        padding: 9px;
+    }
+
+    #saiba > a{
+        font-size: 15px;
+    }
+
+    #empresa{
+        padding: 55px 18px;
+    }
+
+    #sub-titulo h2{
+        font-size: 26px;
+    }
+
+    .texto{
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    #slogan{
+        font-size: 16px;
+    }
+
+    #area{
+        padding: 55px 16px;
+    }
+
+    #titulo-area h3{
+        font-size: 23px !important;
+    }
+
+    .area-atuacao{
+        height: 230px;
+        text-align: center;
+    }
+
+    #linha-lateral{
+        padding: 42px 16px 28px;
+    }
+
+    #titulo-equipe{
+        font-size: 21px;
+    }
+
+    .advogados{
+        height: 280px;
+    }
+
+    .names{
+        width: 100%;
+        text-align: center;
+    }
+
+    #btn-equipe,
+    #btn-areas{
+        width: 210px;
+    }
+
+    /* =========================
+       FOOTER - RESERVADO MOBILE PEQUENO
+    ========================= */
+}

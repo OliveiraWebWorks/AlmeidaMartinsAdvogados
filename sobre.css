@@ -1,0 +1,35 @@
+#empresa{
+    display: flex;
+    flex-direction: column;
+    padding: 130px;
+}
+
+#sub-titulo{
+     border-bottom: 1px solid rgba(128, 128, 128, 0.767);
+}
+
+#sub-titulo > h2{
+    color:#104896;
+}
+
+#container{
+    display: flex;
+    gap: 80px;
+}
+
+img{
+    padding-top: 30px;
+}
+
+#text{
+    padding-top: 50px;
+}
+
+.texto{
+    font-size: 15px;
+}
+
+#slogan{
+    font-size: 18px;
+    color:#104896;
+}
